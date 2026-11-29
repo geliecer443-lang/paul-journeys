@@ -1,0 +1,370 @@
+[
+  {
+    "id": "first-journey",
+    "title": "First Missionary Journey",
+    "dateRange": "c. AD 46–48",
+    "color": "#e11d48",
+    "stops": [
+      {
+        "id": "antioch-syria-1",
+        "order": 1,
+        "city": "Antioch (Syria)",
+        "modernLocation": "Antakya, Turkey",
+        "coordinates": [36.2021, 36.1604],
+        "scriptureRef": "Acts 13:1–3",
+        "summary": "The church in Antioch prays, fasts, and commissions Barnabas and Saul (Paul) for missionary work. Paul later writes Galatians from here after returning.",
+        "historicalContext": "Third-largest city in the Roman Empire and the first major hub where followers of Jesus were called 'Christians'.",
+        "companions": ["Barnabas", "John Mark"],
+        "lettersWritten": ["Galatians"]
+      },
+      {
+        "id": "salamis",
+        "order": 2,
+        "city": "Salamis",
+        "modernLocation": "Near Famagusta, Cyprus",
+        "coordinates": [35.1856, 33.9025],
+        "scriptureRef": "Acts 13:4–5",
+        "summary": "Arriving on Cyprus, Paul and Barnabas proclaim the word of God in the local Jewish synagogues.",
+        "historicalContext": "Major commercial port on the eastern coast of Cyprus with a large Jewish diaspora community.",
+        "companions": ["Barnabas", "John Mark"]
+      },
+      {
+        "id": "paphos",
+        "order": 3,
+        "city": "Paphos",
+        "modernLocation": "Paphos, Cyprus",
+        "coordinates": [34.7754, 32.4245],
+        "scriptureRef": "Acts 13:6–12",
+        "summary": "Paul confronts the magician Elymas (Bar-Jesus), and the Roman proconsul Sergius Paulus believes.",
+        "historicalContext": "Capital of Roman Cyprus and seat of the provincial governor. From this point in Acts, Saul is consistently referred to by his Roman name, Paul.",
+        "companions": ["Barnabas", "John Mark"]
+      },
+      {
+        "id": "perga",
+        "order": 4,
+        "city": "Perga",
+        "modernLocation": "Aksu, Antalya Province, Turkey",
+        "coordinates": [36.9608, 30.8533],
+        "scriptureRef": "Acts 13:13",
+        "summary": "After sailing to Pamphylia, John Mark leaves the team and returns to Jerusalem.",
+        "historicalContext": "Located inland along the Cestrus River, gateway to the rugged Taurus Mountains leading into central Anatolia.",
+        "companions": ["Barnabas"]
+      },
+      {
+        "id": "pisidian-antioch",
+        "order": 5,
+        "city": "Pisidian Antioch",
+        "modernLocation": "Yalvaç, Turkey",
+        "coordinates": [38.3056, 31.1889],
+        "scriptureRef": "Acts 13:14–52",
+        "summary": "Paul delivers his first recorded sermon in the synagogue; facing opposition, they turn to the Gentiles.",
+        "historicalContext": "A Roman military colony in southern Galatia sitting on a major east-west trade highway.",
+        "companions": ["Barnabas"]
+      },
+      {
+        "id": "iconium",
+        "order": 6,
+        "city": "Iconium",
+        "modernLocation": "Konya, Turkey",
+        "coordinates": [37.8746, 32.4932],
+        "scriptureRef": "Acts 14:1–7",
+        "summary": "Many Jews and Greeks believe, but a plot to stone Paul and Barnabas forces them to flee south.",
+        "historicalContext": "A prosperous agricultural hub on the Anatolian plateau located roughly 90 miles southeast of Pisidian Antioch.",
+        "companions": ["Barnabas"]
+      },
+      {
+        "id": "lystra",
+        "order": 7,
+        "city": "Lystra",
+        "modernLocation": "Hatunsaray, Turkey",
+        "coordinates": [37.5778, 32.4536],
+        "scriptureRef": "Acts 14:8–20",
+        "summary": "After healing a crippled man, crowds mistake Paul and Barnabas for Hermes and Zeus; later Paul is stoned and survives.",
+        "historicalContext": "A rural Roman outpost with no recorded synagogue, explaining why Paul appealed to nature and general revelation rather than Hebrew scripture.",
+        "companions": ["Barnabas"]
+      },
+      {
+        "id": "derbe",
+        "order": 8,
+        "city": "Derbe",
+        "modernLocation": "Kerti Höyük, Turkey",
+        "coordinates": [37.4367, 33.1669],
+        "scriptureRef": "Acts 14:20–21",
+        "summary": "Paul and Barnabas preach the gospel and make many disciples before retracing their steps through Lystra, Iconium, and Antioch back to Syria.",
+        "historicalContext": "Eastern frontier town of the Roman province of Galatia, marking the furthest inland reach of the first journey.",
+        "companions": ["Barnabas"]
+      }
+    ]
+  },
+  {
+    "id": "second-journey",
+    "title": "Second Missionary Journey",
+    "dateRange": "c. AD 49–51",
+    "color": "#2563eb",
+    "stops": [
+      {
+        "id": "antioch-syria-2",
+        "order": 1,
+        "city": "Antioch (Syria)",
+        "modernLocation": "Antakya, Turkey",
+        "coordinates": [36.2021, 36.1604],
+        "scriptureRef": "Acts 15:36–41",
+        "summary": "After disagreeing over John Mark, Barnabas sails to Cyprus while Paul chooses Silas and heads overland through Syria and Cilicia.",
+        "historicalContext": "Traveling overland through the Cilician Gates allowed Paul to revisit the churches planted on his first journey.",
+        "companions": ["Silas"]
+      },
+      {
+        "id": "lystra-2",
+        "order": 2,
+        "city": "Derbe & Lystra",
+        "modernLocation": "Hatunsaray, Turkey",
+        "coordinates": [37.5778, 32.4536],
+        "scriptureRef": "Acts 16:1–5",
+        "summary": "Paul meets young Timothy, who is well spoken of by the believers, and invites him to join the missionary team.",
+        "historicalContext": "Timothy had a Jewish mother and a Greek father, making him uniquely suited to bridge Jewish and Gentile audiences.",
+        "companions": ["Silas", "Timothy"]
+      },
+      {
+        "id": "troas-2",
+        "order": 3,
+        "city": "Troas",
+        "modernLocation": "Dalyan, Çanakkale Province, Turkey",
+        "coordinates": [39.7575, 26.1506],
+        "scriptureRef": "Acts 16:6–10",
+        "summary": "Blocked by the Spirit from entering Asia and Bithynia, Paul receives a night vision of a Macedonian man pleading, 'Come over and help us.'",
+        "historicalContext": "Major Roman seaport on the Aegean coast near ancient Troy; Luke joins the narrative here (indicated by 'we' in Acts 16:10).",
+        "companions": ["Silas", "Timothy", "Luke"]
+      },
+      {
+        "id": "philippi",
+        "order": 4,
+        "city": "Philippi",
+        "modernLocation": "Near Kavala, Greece",
+        "coordinates": [41.0131, 24.2869],
+        "scriptureRef": "Acts 16:11–40",
+        "summary": "Lydia becomes the first recorded European convert; Paul and Silas are beaten and imprisoned, then freed after a midnight earthquake.",
+        "historicalContext": "A prominent Roman colony in Macedonia populated by retired Roman veterans, governed directly under Roman law.",
+        "companions": ["Silas", "Timothy", "Luke"]
+      },
+      {
+        "id": "thessalonica",
+        "order": 5,
+        "city": "Thessalonica",
+        "modernLocation": "Thessaloniki, Greece",
+        "coordinates": [40.6401, 22.9444],
+        "scriptureRef": "Acts 17:1–9",
+        "summary": "Paul reasons in the synagogue for three Sabbaths until a hostile mob forces the team to escape by night.",
+        "historicalContext": "Capital of the Roman province of Macedonia and a major port sitting directly on the Via Egnatia military highway.",
+        "companions": ["Silas", "Timothy"]
+      },
+      {
+        "id": "berea",
+        "order": 6,
+        "city": "Berea",
+        "modernLocation": "Veria, Greece",
+        "coordinates": [40.5244, 22.2024],
+        "scriptureRef": "Acts 17:10–15",
+        "summary": "The Berean Jews eagerly examine the Scriptures daily to verify Paul's teaching until agitators arrive from Thessalonica.",
+        "historicalContext": "Off-the-beaten-path Macedonian town at the foot of Mount Vermion; Silas and Timothy remain here briefly while Paul sails south.",
+        "companions": ["Silas", "Timothy"]
+      },
+      {
+        "id": "athens",
+        "order": 7,
+        "city": "Athens",
+        "modernLocation": "Athens, Greece",
+        "coordinates": [37.9715, 23.7257],
+        "scriptureRef": "Acts 17:16–34",
+        "summary": "Paul debates Stoic and Epicurean philosophers and delivers his famous Areopagus address on the 'Unknown God'.",
+        "historicalContext": "Intellectual, artistic, and philosophical capital of the ancient Greco-Roman world.",
+        "companions": ["Alone (waiting for Silas & Timothy)"]
+      },
+      {
+        "id": "corinth",
+        "order": 8,
+        "city": "Corinth",
+        "modernLocation": "Ancient Corinth, Greece",
+        "coordinates": [37.9056, 22.8789],
+        "scriptureRef": "Acts 18:1–18",
+        "summary": "Paul stays 18 months making tents with Aquila and Priscilla, planting a major church and writing to the Thessalonians.",
+        "historicalContext": "Wealthy commercial crossroads controlling trade between the Ionian and Aegean seas.",
+        "companions": ["Silas", "Timothy", "Aquila", "Priscilla"],
+        "lettersWritten": ["1 Thessalonians", "2 Thessalonians"]
+      },
+      {
+        "id": "ephesus-return-2",
+        "order": 9,
+        "city": "Ephesus (Brief Stop)",
+        "modernLocation": "Near Selçuk, Turkey",
+        "coordinates": [37.9411, 27.3419],
+        "scriptureRef": "Acts 18:19–22",
+        "summary": "Sailing eastward across the Aegean, Paul leaves Aquila and Priscilla in Ephesus and promises to return before sailing to Caesarea and Antioch.",
+        "historicalContext": "This short stop laid the groundwork for Paul's multi-year ministry in Ephesus during his next journey.",
+        "companions": ["Aquila", "Priscilla"]
+      }
+    ]
+  },
+  {
+    "id": "third-journey",
+    "title": "Third Missionary Journey",
+    "dateRange": "c. AD 53–57",
+    "color": "#059669",
+    "stops": [
+      {
+        "id": "antioch-syria-3",
+        "order": 1,
+        "city": "Antioch & Galatia",
+        "modernLocation": "Antakya & Central Turkey",
+        "coordinates": [36.2021, 36.1604],
+        "scriptureRef": "Acts 18:23",
+        "summary": "Paul departs Antioch and travels methodically through Galatia and Phrygia, strengthening all the disciples.",
+        "historicalContext": "Paul reinforces the inland churches before heading west to the coastal metropolis of Ephesus.",
+        "companions": ["Timothy", "Erastus"]
+      },
+      {
+        "id": "ephesus",
+        "order": 2,
+        "city": "Ephesus",
+        "modernLocation": "Near Selçuk, Turkey",
+        "coordinates": [37.9411, 27.3419],
+        "scriptureRef": "Acts 19:1–41",
+        "summary": "Paul teaches daily in the hall of Tyrannus for over two years until silversmiths spark a riot over Artemis worship.",
+        "historicalContext": "Capital of Roman Asia and home to the Temple of Artemis, one of the Seven Wonders of the Ancient World.",
+        "companions": ["Timothy", "Erastus", "Gaius", "Aristarchus"],
+        "lettersWritten": ["1 Corinthians"]
+      },
+      {
+        "id": "macedonia-3",
+        "order": 3,
+        "city": "Macedonia (Philippi)",
+        "modernLocation": "Northern Greece",
+        "coordinates": [41.0131, 24.2869],
+        "scriptureRef": "Acts 20:1–2",
+        "summary": "Leaving Ephesus after the riot, Paul travels through Macedonia encouraging the churches and writing 2 Corinthians.",
+        "historicalContext": "Paul organizes a major financial relief collection across the Gentile churches for impoverished believers in Jerusalem.",
+        "companions": ["Titus", "Timothy", "Luke"],
+        "lettersWritten": ["2 Corinthians"]
+      },
+      {
+        "id": "corinth-3",
+        "order": 4,
+        "city": "Corinth (Winter Stay)",
+        "modernLocation": "Ancient Corinth, Greece",
+        "coordinates": [37.9056, 22.8789],
+        "scriptureRef": "Acts 20:2–3",
+        "summary": "Paul spends three winter months in Greece and dictates his landmark letter to the Romans before sailing back north.",
+        "historicalContext": "Phoebe, a deacon from nearby Cenchreae, likely carried Paul's letter to the house churches in Rome.",
+        "companions": ["Luke", "Sopater", "Aristarchus", "Secundus", "Gaius", "Timothy", "Tychicus", "Trophimus"],
+        "lettersWritten": ["Romans"]
+      },
+      {
+        "id": "troas-3",
+        "order": 5,
+        "city": "Troas",
+        "modernLocation": "Dalyan, Çanakkale Province, Turkey",
+        "coordinates": [39.7575, 26.1506],
+        "scriptureRef": "Acts 20:6–12",
+        "summary": "During a late-night gathering, Eutychus falls asleep in a third-story window and falls to his death, but Paul raises him alive.",
+        "historicalContext": "Paul's delegation of church representatives gathers here to accompany the Jerusalem relief fund.",
+        "companions": ["Luke", "Timothy", "Tychicus", "Trophimus"]
+      },
+      {
+        "id": "miletus",
+        "order": 6,
+        "city": "Miletus",
+        "modernLocation": "Balat, Aydın Province, Turkey",
+        "coordinates": [37.5308, 27.2783],
+        "scriptureRef": "Acts 20:17–38",
+        "summary": "To avoid delaying his voyage to Jerusalem by Pentecost, Paul summons the Ephesian elders to Miletus for a tearful farewell speech.",
+        "historicalContext": "Ancient coastal port city about 30 miles south of Ephesus.",
+        "companions": ["Luke", "Tychicus", "Trophimus"]
+      },
+      {
+        "id": "jerusalem-3",
+        "order": 7,
+        "city": "Jerusalem",
+        "modernLocation": "Jerusalem",
+        "coordinates": [31.7784, 35.2296],
+        "scriptureRef": "Acts 21:15–36",
+        "summary": "Paul delivers the Gentile relief collection to James and the elders, but is arrested in the Temple after a false accusation.",
+        "historicalContext": "Roman soldiers from the Antonia Fortress rescue Paul from a mob and place him in protective custody.",
+        "companions": ["Luke", "Trophimus"]
+      }
+    ]
+  },
+  {
+    "id": "rome-voyage",
+    "title": "Voyage to Rome",
+    "dateRange": "c. AD 59–62",
+    "color": "#7c3aed",
+    "stops": [
+      {
+        "id": "caesarea",
+        "order": 1,
+        "city": "Caesarea Maritima",
+        "modernLocation": "Caesarea, Israel",
+        "coordinates": [32.5000, 34.8906],
+        "scriptureRef": "Acts 24–26",
+        "summary": "Held in Roman custody for two years, Paul testifies before Felix, Festus, and King Agrippa, exercising his citizen right to appeal to Caesar.",
+        "historicalContext": "Herod the Great's artificial deep-water harbor and the Roman administrative capital of Judea.",
+        "companions": ["Luke", "Aristarchus"]
+      },
+      {
+        "id": "myra",
+        "order": 2,
+        "city": "Myra",
+        "modernLocation": "Demre, Antalya Province, Turkey",
+        "coordinates": [36.2594, 29.9853],
+        "scriptureRef": "Acts 27:5–6",
+        "summary": "The Roman centurion Julius transfers Paul and the other prisoners onto a large Alexandrian grain ship bound for Italy.",
+        "historicalContext": "Key Lycian port on the southern coast of Asia Minor where grain ships from Egypt stopped before crossing open water.",
+        "companions": ["Luke", "Aristarchus"]
+      },
+      {
+        "id": "fair-havens",
+        "order": 3,
+        "city": "Fair Havens (Crete)",
+        "modernLocation": "Kali Limenes, Crete, Greece",
+        "coordinates": [34.9333, 24.8000],
+        "scriptureRef": "Acts 27:7–12",
+        "summary": "Paul warns that sailing late in the season risks disaster, but the captain sets out anyway and is caught in a hurricane-force northeaster.",
+        "historicalContext": "Exposed southern anchorage on Crete unsuitable for wintering a large cargo vessel.",
+        "companions": ["Luke", "Aristarchus"]
+      },
+      {
+        "id": "malta",
+        "order": 4,
+        "city": "Malta",
+        "modernLocation": "St. Paul's Bay, Malta",
+        "coordinates": [35.9481, 14.3986],
+        "scriptureRef": "Acts 27:39–28:10",
+        "summary": "After drifting 14 days in the storm, the ship runs aground on a sandbar; all 276 aboard survive and winter on the island.",
+        "historicalContext": "Strategic Mediterranean island controlled by Rome; Paul survives a viper bite and heals the father of Publius, the chief official.",
+        "companions": ["Luke", "Aristarchus"]
+      },
+      {
+        "id": "syracuse-puteoli",
+        "order": 5,
+        "city": "Syracuse & Puteoli",
+        "modernLocation": "Syracuse (Sicily) & Pozzuoli (Naples), Italy",
+        "coordinates": [40.8224, 14.1228],
+        "scriptureRef": "Acts 28:11–14",
+        "summary": "After three months, Paul sails via Syracuse and Rhegium to Puteoli, where local believers welcome him before he walks up the Appian Way.",
+        "historicalContext": "Puteoli (modern Pozzuoli near Naples) was Rome's primary commercial port for Egyptian grain imports.",
+        "companions": ["Luke", "Aristarchus"]
+      },
+      {
+        "id": "rome",
+        "order": 6,
+        "city": "Rome",
+        "modernLocation": "Rome, Italy",
+        "coordinates": [41.9028, 12.4964],
+        "scriptureRef": "Acts 28:16–31",
+        "summary": "Under house arrest for two years guarded by a Roman soldier, Paul preaches unhindered to visitors and writes the Prison Epistles.",
+        "historicalContext": "Heart of the Roman Empire with a population exceeding one million residents.",
+        "companions": ["Luke", "Timothy", "Tychicus", "Epaphroditus", "Onesimus", "John Mark"],
+        "lettersWritten": ["Ephesians", "Philippians", "Colossians", "Philemon"]
+      }
+    ]
+  }
+]
