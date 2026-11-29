@@ -1,3 +1,8 @@
+export interface CompanionInfo {
+  name: string
+  role: string
+}
+
 export interface JourneyStop {
   id: string
   order: number
@@ -7,7 +12,7 @@ export interface JourneyStop {
   scriptureRef: string
   summary: string
   historicalContext: string
-  companions: string[]
+  companions: CompanionInfo[]
   lettersWritten?: string[]
 }
 

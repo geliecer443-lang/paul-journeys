@@ -1,6 +1,6 @@
 "use client"
 
-import type { JourneyStop, MissionaryJourney } from "@/src/types/journey"
+import type { JourneyStop, MissionaryJourney } from "@/types/journey"
 import { Button } from "@/components/ui/button"
 import {
   BookOpen,
@@ -56,7 +56,9 @@ export default function StopDetails({
 
   const matchingStopsCount = selectedCompanion
     ? journey.stops.filter((stop) =>
-        stop.companions.includes(selectedCompanion)
+        stop.companions.some(
+          (companion) => companion.name === selectedCompanion
+        )
       ).length
     : 0
 
@@ -126,38 +128,58 @@ export default function StopDetails({
           <hr className="border-slate-200" />
 
           <div>
-            <div className="mb-2 flex items-center justify-between">
+            <div className="mb-2.5 flex items-center justify-between">
               <div className="flex items-center gap-1.5 text-xs font-bold tracking-wider text-slate-500 uppercase">
                 <Users
                   aria-hidden="true"
                   className="h-3.5 w-3.5 text-slate-600"
                 />
-                Travel Companions
+                Travel Companions ({selectedStop.companions.length})
               </div>
               <span className="text-[11px] text-slate-400">
-                Click to highlight cities
+                Click name to highlight stops
               </span>
             </div>
-            <div className="flex flex-wrap gap-2">
-              {selectedStop.companions.map((person) => {
-                const isHighlighted = selectedCompanion === person
+            <div className="space-y-2.5">
+              {selectedStop.companions.map((companion) => {
+                const isHighlighted = selectedCompanion === companion.name
 
                 return (
-                  <button
-                    key={person}
-                    type="button"
-                    aria-pressed={isHighlighted}
-                    onClick={() =>
-                      onSelectCompanion(isHighlighted ? null : person)
-                    }
-                    className={`rounded-full px-2.5 py-0.5 text-xs font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
+                  <div
+                    key={companion.name}
+                    className={`rounded-lg border p-3 transition-all ${
                       isHighlighted
-                        ? "bg-amber-500 text-white shadow-sm hover:bg-amber-600"
-                        : "bg-secondary text-slate-700 hover:bg-slate-200"
+                        ? "border-amber-400 bg-amber-50 shadow-sm"
+                        : "border-slate-200/80 bg-slate-50/80 hover:bg-slate-100"
                     }`}
                   >
-                    {person}
-                  </button>
+                    <div className="mb-1 flex items-center justify-between">
+                      <button
+                        type="button"
+                        aria-pressed={isHighlighted}
+                        onClick={() =>
+                          onSelectCompanion(
+                            isHighlighted ? null : companion.name
+                          )
+                        }
+                        className={`cursor-pointer rounded-full px-2.5 py-1 text-sm font-bold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
+                          isHighlighted
+                            ? "bg-amber-500 text-white hover:bg-amber-600"
+                            : "bg-slate-100 text-slate-800 hover:bg-slate-200"
+                        }`}
+                      >
+                        {companion.name}
+                      </button>
+                      {isHighlighted && (
+                        <span className="rounded-full bg-amber-500 px-1.5 py-0 text-[10px] text-white">
+                          Highlighted on Map
+                        </span>
+                      )}
+                    </div>
+                    <p className="text-xs leading-relaxed text-slate-600">
+                      {companion.role}
+                    </p>
+                  </div>
                 )
               })}
             </div>

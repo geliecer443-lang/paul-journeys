@@ -1,0 +1,797 @@
+[
+  {
+    "id": "first-journey",
+    "title": "First Missionary Journey",
+    "dateRange": "c. AD 46–48",
+    "color": "#e11d48",
+    "stops": [
+      {
+        "id": "antioch-syria-1",
+        "order": 1,
+        "city": "Antioch (Syria)",
+        "modernLocation": "Antakya, Turkey",
+        "coordinates": [
+          36.2021,
+          36.1604
+        ],
+        "scriptureRef": "Acts 13:1–3",
+        "summary": "During a season of worship and fasting, the Holy Spirit directs the multicultural church leadership in Antioch to set apart Barnabas and Saul for missionary work. The elders lay hands on them, pray, and send them off to Seleucia to set sail. Upon returning from this journey, Paul writes his urgent letter to the Galatians from here.",
+        "historicalContext": "Founded in 300 BC along the Orontes River, Syrian Antioch was the third-largest city in the Roman Empire (after Rome and Alexandria) with roughly 500,000 residents. It was a diverse crossroads of Greek, Roman, Syrian, and Jewish cultures—and the first place followers of Jesus were called 'Christians' (Acts 11:26).",
+        "companions": [
+          {
+            "name": "Barnabas",
+            "role": "Cypriot Levite known as 'Son of Encouragement'; mentored Saul and introduced him to the Jerusalem apostles."
+          },
+          {
+            "name": "John Mark",
+            "role": "Barnabas's younger cousin from Jerusalem who served as their helper/attendant before returning home at Perga."
+          }
+        ],
+        "lettersWritten": [
+          "Galatians"
+        ]
+      },
+      {
+        "id": "salamis",
+        "order": 2,
+        "city": "Salamis",
+        "modernLocation": "Near Famagusta, Cyprus",
+        "coordinates": [
+          35.1856,
+          33.9025
+        ],
+        "scriptureRef": "Acts 13:4–5",
+        "summary": "Sailing roughly 130 miles southwest from Seleucia, Paul and Barnabas land on Barnabas's home island of Cyprus. Following Paul's lifelong pattern of 'to the Jew first,' they immediately proclaim the gospel across multiple Jewish synagogues in the port city.",
+        "historicalContext": "Salamis was the largest commercial port on Cyprus's eastern coast and housed a thriving Jewish diaspora community engaged in copper and timber trade—helping explain Acts' reference to multiple synagogues in the city.",
+        "companions": [
+          {
+            "name": "Barnabas",
+            "role": "Native of Cyprus whose local connections opened doors across the island."
+          },
+          {
+            "name": "John Mark",
+            "role": "Assisted the team with travel logistics and teaching."
+          }
+        ]
+      },
+      {
+        "id": "paphos",
+        "order": 3,
+        "city": "Paphos",
+        "modernLocation": "Paphos, Cyprus",
+        "coordinates": [
+          34.7754,
+          32.4245
+        ],
+        "scriptureRef": "Acts 13:6–12",
+        "summary": "Traveling the length of Cyprus, the team meets the Roman governor Sergius Paulus, who is eager to hear God's word. When the court sorcerer Elymas (Bar-Jesus) tries to oppose them, Paul rebukes him with temporary blindness, prompting the proconsul to believe.",
+        "historicalContext": "Paphos was the Roman administrative capital of Cyprus and a major center for the worship of Aphrodite. Luke begins calling Saul by his Roman cognomen 'Paul' here, fitting the mission's widening reach into the Roman Gentile world.",
+        "companions": [
+          {
+            "name": "Barnabas",
+            "role": "Co-leader of the mission on his home island."
+          },
+          {
+            "name": "John Mark",
+            "role": "Accompanied the team through Cyprus before the crossing to Pamphylia."
+          }
+        ]
+      },
+      {
+        "id": "perga",
+        "order": 4,
+        "city": "Perga",
+        "modernLocation": "Aksu, Antalya Province, Turkey",
+        "coordinates": [
+          36.9608,
+          30.8533
+        ],
+        "scriptureRef": "Acts 13:13",
+        "summary": "After sailing from Cyprus, Paul, Barnabas, and John Mark land at Perga in Pamphylia. John Mark leaves the group and returns to Jerusalem, while Paul and Barnabas continue inland through the Taurus range toward Pisidian Antioch.",
+        "historicalContext": "Perga was a major city of Pamphylia on the Cestrus River, connected to the coast by river travel. Its surviving theater, stadium, and colonnaded streets reflect its importance as a regional center in the Roman period.",
+        "companions": [
+          {
+            "name": "Barnabas",
+            "role": "Paul's missionary partner who continues inland after John Mark returns to Jerusalem."
+          },
+          {
+            "name": "John Mark",
+            "role": "Missionary assistant who leaves the team at Perga and returns to Jerusalem."
+          }
+        ]
+      },
+      {
+        "id": "pisidian-antioch",
+        "order": 5,
+        "city": "Pisidian Antioch",
+        "modernLocation": "Yalvaç, Turkey",
+        "coordinates": [
+          38.3056,
+          31.1889
+        ],
+        "scriptureRef": "Acts 13:14–52",
+        "summary": "After landing at Perga, where John Mark departs for Jerusalem, and crossing the rugged Taurus Mountains, Paul delivers his longest recorded synagogue sermon—tracing Israel's history from the Exodus to David and culminating in Jesus' resurrection. When opposition grows, Paul and Barnabas announce that they will bring the message to the Gentiles.",
+        "historicalContext": "Situated about 3,600 feet above sea level in southern Galatia, Pisidian Antioch was an influential Roman military colony settled by veterans under Augustus. Its civic leaders held considerable political sway, and the city stood on important routes connecting the Anatolian interior with the coast.",
+        "companions": [
+          {
+            "name": "Barnabas",
+            "role": "Stood beside Paul as they proclaimed the message to Jewish and Gentile audiences."
+          }
+        ]
+      },
+      {
+        "id": "iconium",
+        "order": 6,
+        "city": "Iconium",
+        "modernLocation": "Konya, Turkey",
+        "coordinates": [
+          37.8746,
+          32.4932
+        ],
+        "scriptureRef": "Acts 14:1–7",
+        "summary": "In Iconium, Paul and Barnabas preach in the synagogue, and many Jews and Greeks believe. Opposition divides the city, and when a plot develops to mistreat and stone them, the missionaries flee to Lystra and Derbe.",
+        "historicalContext": "Iconium was a prosperous settlement on the Anatolian plateau, positioned near routes linking Phrygia and Lycaonia. Its fertile surroundings and location on regional roads made it a natural center for travel and commerce.",
+        "companions": [
+          {
+            "name": "Barnabas",
+            "role": "Paul's fellow missionary who preached and faced opposition with him."
+          }
+        ]
+      },
+      {
+        "id": "lystra",
+        "order": 7,
+        "city": "Lystra",
+        "modernLocation": "Hatunsaray, Turkey",
+        "coordinates": [
+          37.5778,
+          32.4536
+        ],
+        "scriptureRef": "Acts 14:8–20",
+        "summary": "At Lystra, Paul heals a man who had been unable to walk since birth. The crowd mistakes Paul and Barnabas for Hermes and Zeus and prepares sacrifices, but the missionaries urge them to turn from these honors; later, opponents stone Paul and leave him outside the city.",
+        "historicalContext": "Lystra was a Roman colony in rural Lycaonia, distinct from the larger Greek-speaking cities along the coast. Its local setting helps explain the crowd's response to the healing and the missionaries' appeal to the Creator rather than to synagogue history.",
+        "companions": [
+          {
+            "name": "Barnabas",
+            "role": "Paul's fellow missionary, whom the crowd identified as Zeus during the healing."
+          }
+        ]
+      },
+      {
+        "id": "derbe",
+        "order": 8,
+        "city": "Derbe",
+        "modernLocation": "Kerti Höyük, Turkey",
+        "coordinates": [
+          37.4367,
+          33.1669
+        ],
+        "scriptureRef": "Acts 14:20–21",
+        "summary": "Paul and Barnabas preach in Derbe and make many disciples. They then retrace their route through Lystra, Iconium, and Pisidian Antioch, strengthening the new communities and appointing elders before returning to Syria.",
+        "historicalContext": "Derbe lay near the eastern edge of the Roman province of Galatia, beyond the main plateau cities visited earlier. Its location made it the farthest inland point of this journey before the missionaries began their return westward.",
+        "companions": [
+          {
+            "name": "Barnabas",
+            "role": "Paul's fellow missionary who helped establish and revisit the churches."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "second-journey",
+    "title": "Second Missionary Journey",
+    "dateRange": "c. AD 49–51",
+    "color": "#2563eb",
+    "stops": [
+      {
+        "id": "antioch-syria-2",
+        "order": 1,
+        "city": "Antioch (Syria)",
+        "modernLocation": "Antakya, Turkey",
+        "coordinates": [
+          36.2021,
+          36.1604
+        ],
+        "scriptureRef": "Acts 15:36–41",
+        "summary": "Following the Jerusalem Council, Paul proposes revisiting the churches planted on the first journey. After Paul and Barnabas sharply disagree over bringing John Mark, they form two missionary teams: Barnabas sails to Cyprus with Mark, while Paul chooses Silas and travels overland through Syria and Cilicia.",
+        "historicalContext": "The overland route passed through the Cilician Gates, a narrow mountain corridor through the Taurus range. It allowed Paul to revisit inland churches and deliver the Jerusalem Council's decision that Gentile believers did not need to adopt Mosaic ceremonial requirements.",
+        "companions": [
+          {
+            "name": "Silas",
+            "role": "Prophet and respected leader from the Jerusalem church; like Paul, he held Roman citizenship."
+          }
+        ]
+      },
+      {
+        "id": "lystra-2",
+        "order": 2,
+        "city": "Derbe & Lystra",
+        "modernLocation": "Hatunsaray, Turkey",
+        "coordinates": [
+          37.5778,
+          32.4536
+        ],
+        "scriptureRef": "Acts 16:1–5",
+        "summary": "In Derbe and Lystra, Paul meets Timothy, a young believer well regarded by the local churches, and invites him to join the mission. Paul has Timothy circumcised because of the Jewish communities they will visit, then the team continues delivering the Jerusalem Council's decisions.",
+        "historicalContext": "Timothy's mother was Jewish and his father Greek, giving him connections to both communities. Lystra had already received Paul's message on the first journey, and the believers there had come to know Timothy's character and service.",
+        "companions": [
+          {
+            "name": "Silas",
+            "role": "Paul's missionary partner and representative of the Jerusalem church."
+          },
+          {
+            "name": "Timothy",
+            "role": "Young disciple from Lystra who joins Paul and Silas as a missionary coworker."
+          }
+        ]
+      },
+      {
+        "id": "troas-2",
+        "order": 3,
+        "city": "Troas",
+        "modernLocation": "Dalyan, Çanakkale Province, Turkey",
+        "coordinates": [
+          39.7575,
+          26.1506
+        ],
+        "scriptureRef": "Acts 16:6–10",
+        "summary": "After traveling through Phrygia and Galatia, Paul and his companions reach Troas, where a vision directs them toward Macedonia. Luke's account shifts to the first-person plural here, indicating that he joined the traveling group before they crossed the Aegean Sea.",
+        "historicalContext": "Alexandria Troas was a Roman colony and an important port on the Aegean coast, near the site of ancient Troy. Its harbor connected Asia Minor with Macedonia and other destinations across the sea.",
+        "companions": [
+          {
+            "name": "Silas",
+            "role": "Paul's missionary partner who accompanies him across Asia Minor."
+          },
+          {
+            "name": "Timothy",
+            "role": "Young missionary coworker traveling with Paul and Silas."
+          },
+          {
+            "name": "Luke",
+            "role": "Physician and traditional author of Acts; joins the narrative's traveling group at Troas."
+          }
+        ]
+      },
+      {
+        "id": "philippi",
+        "order": 4,
+        "city": "Philippi",
+        "modernLocation": "Near Kavala, Greece",
+        "coordinates": [
+          41.0131,
+          24.2869
+        ],
+        "scriptureRef": "Acts 16:11–40",
+        "summary": "Guided by the Macedonian vision at Troas, Paul's team crosses into Europe. By a riverbank outside Philippi, Lydia, a merchant of purple cloth, becomes one of the first recorded European converts. After Paul casts a spirit out of a slave girl, he and Silas are beaten and jailed; a midnight earthquake opens the prison and leads to the jailer's conversion.",
+        "historicalContext": "Named for Philip II of Macedon, Philippi was a Roman colony governed by Roman magistrates and proud of its Roman identity. The community of worshippers met at a place of prayer by the Gangites River, likely because the Jewish population was too small to form a synagogue.",
+        "companions": [
+          {
+            "name": "Silas",
+            "role": "Sang hymns with Paul in the Philippian jail and later sought a public apology from the magistrates."
+          },
+          {
+            "name": "Timothy",
+            "role": "Young disciple from Lystra recruited by Paul as a trusted coworker and envoy."
+          },
+          {
+            "name": "Luke",
+            "role": "Physician and traditional author of Acts; the first-person narrative places him with the group at Troas and Philippi."
+          }
+        ]
+      },
+      {
+        "id": "thessalonica",
+        "order": 5,
+        "city": "Thessalonica",
+        "modernLocation": "Thessaloniki, Greece",
+        "coordinates": [
+          40.6401,
+          22.9444
+        ],
+        "scriptureRef": "Acts 17:1–9",
+        "summary": "Paul reasons in the synagogue for several Sabbaths, explaining the message about Jesus, and some listeners join the believers. When opposition gathers a crowd at Jason's house, the team leaves by night for Berea, while the new community continues to face pressure.",
+        "historicalContext": "Thessalonica was the capital of Macedonia and a major port on the Via Egnatia, the Roman road connecting the Adriatic with Byzantium. Its busy commercial setting brought together residents and travelers from across the region.",
+        "companions": [
+          {
+            "name": "Silas",
+            "role": "Paul's missionary partner who shared the work and left the city with him."
+          },
+          {
+            "name": "Timothy",
+            "role": "Paul's younger coworker who helped establish and later encourage the Thessalonian church."
+          }
+        ]
+      },
+      {
+        "id": "berea",
+        "order": 6,
+        "city": "Berea",
+        "modernLocation": "Veria, Greece",
+        "coordinates": [
+          40.5244,
+          22.2024
+        ],
+        "scriptureRef": "Acts 17:10–15",
+        "summary": "The Bereans welcome Paul's teaching and examine the Scriptures to assess it; many believe, including prominent Greek women and men. When opponents from Thessalonica arrive, Paul leaves for the coast, while Silas and Timothy remain briefly with the new believers.",
+        "historicalContext": "Berea was a Macedonian town at the foot of Mount Vermion, away from the principal coastal route. Its position offered a temporary refuge for the missionaries, although news of their work quickly reached it from Thessalonica.",
+        "companions": [
+          {
+            "name": "Silas",
+            "role": "Paul's missionary partner who remained with the Berean believers after Paul departed."
+          },
+          {
+            "name": "Timothy",
+            "role": "Paul's coworker who stayed briefly to strengthen the new community."
+          }
+        ]
+      },
+      {
+        "id": "athens",
+        "order": 7,
+        "city": "Athens",
+        "modernLocation": "Athens, Greece",
+        "coordinates": [
+          37.9715,
+          23.7257
+        ],
+        "scriptureRef": "Acts 17:16–34",
+        "summary": "Waiting in Athens for Silas and Timothy, Paul is troubled by the city's many images and debates with people in the marketplace. At the Areopagus he addresses local philosophers, using an altar inscription as a starting point to speak about the Creator, resurrection, and judgment.",
+        "historicalContext": "Athens remained a renowned center of philosophy, literature, and civic memory, even under Roman rule. The Areopagus was both a prominent meeting place and the name of a council associated with the city's public and religious life.",
+        "companions": []
+      },
+      {
+        "id": "corinth",
+        "order": 8,
+        "city": "Corinth",
+        "modernLocation": "Ancient Corinth, Greece",
+        "coordinates": [
+          37.9056,
+          22.8789
+        ],
+        "scriptureRef": "Acts 18:1–18",
+        "summary": "Arriving in Corinth from Athens, Paul partners with Jewish tentmakers Aquila and Priscilla, working with them during the week and reasoning in the synagogue each Sabbath. Encouraged by a vision, he stays for eighteen months, establishes a church, and writes to the Thessalonians while Silas and Timothy join him from Macedonia.",
+        "historicalContext": "Corinth stood on a narrow isthmus with access to the harbors of Lechaeum and Cenchreae, making it a wealthy commercial crossroads. It was the Roman capital of Achaia; the public Bema was the setting for Gallio's hearing of the charges against Paul.",
+        "companions": [
+          {
+            "name": "Silas",
+            "role": "Rejoined Paul from Macedonia with support and news from the Thessalonian church."
+          },
+          {
+            "name": "Timothy",
+            "role": "Brought news from Thessalonica that encouraged Paul and informed his letter to that church."
+          },
+          {
+            "name": "Aquila",
+            "role": "Jewish tentmaker expelled from Rome under Claudius; Paul's coworker and host."
+          },
+          {
+            "name": "Priscilla",
+            "role": "Aquila's wife, fellow tentmaker, and coworker in teaching and church ministry."
+          }
+        ],
+        "lettersWritten": [
+          "1 Thessalonians",
+          "2 Thessalonians"
+        ]
+      },
+      {
+        "id": "ephesus-return-2",
+        "order": 9,
+        "city": "Ephesus (Brief Stop)",
+        "modernLocation": "Near Selçuk, Turkey",
+        "coordinates": [
+          37.9411,
+          27.3419
+        ],
+        "scriptureRef": "Acts 18:19–22",
+        "summary": "On the return voyage, Paul stops briefly at Ephesus and reasons in the synagogue. He leaves Aquila and Priscilla there, promises to return if circumstances allow, and sails on toward Caesarea and Antioch.",
+        "historicalContext": "Ephesus was a major port and the leading city of Roman Asia, with a large population and a sanctuary of Artemis that drew visitors from across the region. Paul's short visit prepared for the longer ministry he would undertake there on the next journey.",
+        "companions": [
+          {
+            "name": "Aquila",
+            "role": "Tentmaker and coworker who remained in Ephesus to help establish the local church."
+          },
+          {
+            "name": "Priscilla",
+            "role": "Aquila's wife and coworker who stayed in Ephesus and later helped instruct Apollos."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "third-journey",
+    "title": "Third Missionary Journey",
+    "dateRange": "c. AD 53–57",
+    "color": "#059669",
+    "stops": [
+      {
+        "id": "antioch-syria-3",
+        "order": 1,
+        "city": "Antioch & Galatia",
+        "modernLocation": "Antakya & Central Turkey",
+        "coordinates": [
+          36.2021,
+          36.1604
+        ],
+        "scriptureRef": "Acts 18:23",
+        "summary": "After a period in Antioch, Paul travels through Galatia and Phrygia, strengthening the disciples in the communities established earlier. He continues west toward Ephesus, preparing for an extended season of teaching and ministry.",
+        "historicalContext": "The route crossed inland districts of Roman Asia Minor, where cities were linked by imperial roads and local trade routes. Revisiting these communities helped maintain ties among churches spread across the region.",
+        "companions": [
+          {
+            "name": "Timothy",
+            "role": "Trusted younger coworker who helped strengthen the churches and carry messages."
+          },
+          {
+            "name": "Erastus",
+            "role": "Church coworker who traveled with Paul during part of the regional mission."
+          }
+        ]
+      },
+      {
+        "id": "ephesus",
+        "order": 2,
+        "city": "Ephesus",
+        "modernLocation": "Near Selçuk, Turkey",
+        "coordinates": [
+          37.9411,
+          27.3419
+        ],
+        "scriptureRef": "Acts 19:1–41",
+        "summary": "In Ephesus, Paul encounters disciples who have received John's baptism, teaches in the synagogue and then the hall of Tyrannus, and remains for more than two years. The message spreads through the province, while a dispute over Artemis worship eventually sparks a public disturbance led by local craftsmen.",
+        "historicalContext": "Ephesus was the capital of Roman Asia and a major Aegean port. Its Temple of Artemis was one of antiquity's most celebrated sanctuaries, and the city's craft economy included silversmiths who made religious objects for pilgrims.",
+        "companions": [
+          {
+            "name": "Timothy",
+            "role": "Paul's trusted coworker who helped teach and support the churches in the region."
+          },
+          {
+            "name": "Erastus",
+            "role": "Coworker associated with Paul's wider mission in Asia and Macedonia."
+          },
+          {
+            "name": "Gaius",
+            "role": "Macedonian travel companion caught up in the Ephesus disturbance."
+          },
+          {
+            "name": "Aristarchus",
+            "role": "Macedonian coworker and travel companion during Paul's ministry in Asia."
+          }
+        ],
+        "lettersWritten": [
+          "1 Corinthians"
+        ]
+      },
+      {
+        "id": "macedonia-3",
+        "order": 3,
+        "city": "Macedonia (Philippi)",
+        "modernLocation": "Northern Greece",
+        "coordinates": [
+          41.0131,
+          24.2869
+        ],
+        "scriptureRef": "Acts 20:1–2",
+        "summary": "After the disturbance in Ephesus, Paul leaves for Macedonia and visits the believers, offering encouragement. During this period he receives news from the churches and writes to Corinth, including the letter known as 2 Corinthians, before continuing south.",
+        "historicalContext": "Macedonia's cities were joined by the Via Egnatia and local roads, making travel between congregations comparatively direct. Paul also organized contributions from Gentile churches to support impoverished believers in Jerusalem.",
+        "companions": [
+          {
+            "name": "Titus",
+            "role": "Paul's trusted envoy who carried messages and reported on the Corinthian church."
+          },
+          {
+            "name": "Timothy",
+            "role": "Paul's younger coworker who accompanied him in strengthening the Macedonian churches."
+          },
+          {
+            "name": "Luke",
+            "role": "Physician and travel companion traditionally identified as the author of Acts."
+          }
+        ],
+        "lettersWritten": [
+          "2 Corinthians"
+        ]
+      },
+      {
+        "id": "corinth-3",
+        "order": 4,
+        "city": "Corinth (Winter Stay)",
+        "modernLocation": "Ancient Corinth, Greece",
+        "coordinates": [
+          37.9056,
+          22.8789
+        ],
+        "scriptureRef": "Acts 20:2–3",
+        "summary": "Paul spends three months in Greece, likely including a winter stay in Corinth, and writes to the Roman believers before returning toward Macedonia. He coordinates the collection for Jerusalem with representatives from several churches and plans the next stage of his journey.",
+        "historicalContext": "Corinth's location between two seas made it an important center for travel and commerce. The collection connected Gentile congregations with the Jerusalem church, and Phoebe from nearby Cenchreae is traditionally understood to have carried Paul's letter to Rome.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Travel companion whose first-person account follows the delegation toward Jerusalem."
+          },
+          {
+            "name": "Sopater",
+            "role": "Believer from Berea and representative accompanying the collection."
+          },
+          {
+            "name": "Aristarchus",
+            "role": "Macedonian coworker and representative traveling with Paul."
+          },
+          {
+            "name": "Secundus",
+            "role": "Thessalonian believer accompanying the delegation to Jerusalem."
+          },
+          {
+            "name": "Gaius",
+            "role": "Representative from Derbe who traveled with the collection party."
+          },
+          {
+            "name": "Timothy",
+            "role": "Paul's trusted coworker and representative of the churches."
+          },
+          {
+            "name": "Tychicus",
+            "role": "Asian coworker and messenger accompanying the delegation."
+          },
+          {
+            "name": "Trophimus",
+            "role": "Ephesian believer traveling with Paul and the Jerusalem-bound party."
+          }
+        ],
+        "lettersWritten": [
+          "Romans"
+        ]
+      },
+      {
+        "id": "troas-3",
+        "order": 5,
+        "city": "Troas",
+        "modernLocation": "Dalyan, Çanakkale Province, Turkey",
+        "coordinates": [
+          39.7575,
+          26.1506
+        ],
+        "scriptureRef": "Acts 20:6–12",
+        "summary": "After the group sails from Philippi and reaches Troas, believers gather on the first day of the week to break bread. When Eutychus falls from an upper story during Paul's late teaching, Paul goes to him and the gathering continues with renewed relief.",
+        "historicalContext": "Troas was a Roman colony and a strategic port between Macedonia and Asia Minor. The delegation's route through the city was part of a larger journey carrying contributions from Gentile churches to Jerusalem.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Travel companion and narrator of the first-person account of the voyage."
+          },
+          {
+            "name": "Timothy",
+            "role": "Paul's younger coworker traveling with the Jerusalem-bound delegation."
+          },
+          {
+            "name": "Tychicus",
+            "role": "Asian coworker accompanying Paul and the church representatives."
+          },
+          {
+            "name": "Trophimus",
+            "role": "Ephesian believer traveling with the group toward Jerusalem."
+          }
+        ]
+      },
+      {
+        "id": "miletus",
+        "order": 6,
+        "city": "Miletus",
+        "modernLocation": "Balat, Aydın Province, Turkey",
+        "coordinates": [
+          37.5308,
+          27.2783
+        ],
+        "scriptureRef": "Acts 20:17–38",
+        "summary": "Rather than delay in Ephesus, Paul summons its elders to meet him at Miletus. He recalls his ministry among them, warns of future challenges, and entrusts the community to their care before a tearful farewell.",
+        "historicalContext": "Miletus was an ancient port south of Ephesus, though silting had diminished its harbor by the Roman period. Its position allowed Paul to meet the Ephesian leaders without entering the city and losing time on his voyage.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Travel companion who records the voyage and farewell meeting."
+          },
+          {
+            "name": "Tychicus",
+            "role": "Asian coworker accompanying Paul on the journey to Jerusalem."
+          },
+          {
+            "name": "Trophimus",
+            "role": "Ephesian companion whose presence later becomes central to the events in Jerusalem."
+          }
+        ]
+      },
+      {
+        "id": "jerusalem-3",
+        "order": 7,
+        "city": "Jerusalem",
+        "modernLocation": "Jerusalem",
+        "coordinates": [
+          31.7784,
+          35.2296
+        ],
+        "scriptureRef": "Acts 21:15–36",
+        "summary": "Paul arrives in Jerusalem and meets with James and the elders, delivering the collection gathered among Gentile churches. A dispute in the Temple leads to his arrest, and Roman soldiers remove him from the crowd and place him under guard.",
+        "historicalContext": "Jerusalem was the religious center of Judea, then governed under Roman authority. The Antonia Fortress stood beside the Temple complex, allowing Roman troops to respond quickly to disturbances in its courts.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Travel companion who records Paul's arrival, arrest, and subsequent hearings."
+          },
+          {
+            "name": "Trophimus",
+            "role": "Ephesian believer whose presence near Paul becomes part of the accusation that triggers the unrest."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rome-voyage",
+    "title": "Voyage to Rome",
+    "dateRange": "c. AD 59–62",
+    "color": "#7c3aed",
+    "stops": [
+      {
+        "id": "caesarea",
+        "order": 1,
+        "city": "Caesarea Maritima",
+        "modernLocation": "Caesarea, Israel",
+        "coordinates": [
+          32.5,
+          34.8906
+        ],
+        "scriptureRef": "Acts 24–26",
+        "summary": "Held in Caesarea for two years, Paul answers accusations before the governors Felix and Festus and then King Agrippa. He appeals to Caesar as a Roman citizen, setting the voyage to Rome in motion.",
+        "historicalContext": "Caesarea Maritima was built by Herod the Great with an artificial harbor and monumental civic buildings. It served as the Roman administrative center of Judea and housed the governor's headquarters and military forces.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Travel companion and traditional author of Acts, present through Paul's hearings and voyage preparations."
+          },
+          {
+            "name": "Aristarchus",
+            "role": "Macedonian coworker who accompanies Paul while he is sent to Rome."
+          }
+        ]
+      },
+      {
+        "id": "myra",
+        "order": 2,
+        "city": "Myra",
+        "modernLocation": "Demre, Antalya Province, Turkey",
+        "coordinates": [
+          36.2594,
+          29.9853
+        ],
+        "scriptureRef": "Acts 27:5–6",
+        "summary": "The centurion Julius transfers Paul and the other prisoners at Myra to a ship from Alexandria bound for Italy. The vessel continues west along the southern coast of Asia Minor before the changing winds slow its progress.",
+        "historicalContext": "Myra was an important port in Lycia and a stop for grain ships traveling from Egypt toward Rome. Its harbor connected coastal trade with inland routes through the rugged Taurus region.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Travel companion who narrates the voyage in the first person."
+          },
+          {
+            "name": "Aristarchus",
+            "role": "Macedonian coworker who remains with Paul during the voyage to Rome."
+          }
+        ]
+      },
+      {
+        "id": "fair-havens",
+        "order": 3,
+        "city": "Fair Havens (Crete)",
+        "modernLocation": "Kali Limenes, Crete, Greece",
+        "coordinates": [
+          34.9333,
+          24.8
+        ],
+        "scriptureRef": "Acts 27:7–12",
+        "summary": "The ship reaches Fair Havens on Crete as the dangerous sailing season approaches. Paul warns that continuing will risk cargo and lives, but the captain and owner choose to seek a more suitable harbor and sail onward.",
+        "historicalContext": "Fair Havens was a small southern Cretan anchorage near modern Kali Limenes. Its exposure made it a poor place for a large vessel to winter, creating pressure to continue toward a more sheltered port.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Travel companion recording Paul's warning and the ship's progress."
+          },
+          {
+            "name": "Aristarchus",
+            "role": "Macedonian coworker accompanying Paul among the prisoners and crew."
+          }
+        ]
+      },
+      {
+        "id": "malta",
+        "order": 4,
+        "city": "Malta",
+        "modernLocation": "St. Paul's Bay, Malta",
+        "coordinates": [
+          35.9481,
+          14.3986
+        ],
+        "scriptureRef": "Acts 27:39–28:10",
+        "summary": "After many days adrift in a violent storm, the ship runs aground near Malta and breaks apart, but everyone aboard reaches shore safely. Paul survives a snakebite, and later heals the father of Publius, prompting islanders to bring others for care.",
+        "historicalContext": "Malta occupied a strategic position in the central Mediterranean sea lanes. The account describes a winter stay on the island, where local hospitality helped the survivors recover before they resumed the voyage.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Travel companion and narrator of the shipwreck and winter on Malta."
+          },
+          {
+            "name": "Aristarchus",
+            "role": "Macedonian coworker who survives the shipwreck alongside Paul."
+          }
+        ]
+      },
+      {
+        "id": "syracuse-puteoli",
+        "order": 5,
+        "city": "Syracuse & Puteoli",
+        "modernLocation": "Syracuse (Sicily) & Pozzuoli (Naples), Italy",
+        "coordinates": [
+          40.8224,
+          14.1228
+        ],
+        "scriptureRef": "Acts 28:11–14",
+        "summary": "After wintering on Malta, Paul and the others sail first to Syracuse and then to Rhegium and Puteoli. Believers in Puteoli welcome Paul, and he continues overland toward Rome with fellow Christians who meet him along the way.",
+        "historicalContext": "Syracuse was a major Sicilian harbor, while Puteoli near modern Pozzuoli served as one of Italy's principal ports for grain and eastern Mediterranean trade. The Appian Way linked the region with Rome.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Travel companion who records the final stages of the journey to Rome."
+          },
+          {
+            "name": "Aristarchus",
+            "role": "Macedonian coworker accompanying Paul from Malta to Italy."
+          }
+        ]
+      },
+      {
+        "id": "rome",
+        "order": 6,
+        "city": "Rome",
+        "modernLocation": "Rome, Italy",
+        "coordinates": [
+          41.9028,
+          12.4964
+        ],
+        "scriptureRef": "Acts 28:16–31",
+        "summary": "In Rome, Paul is allowed to live under guard in rented quarters and welcomes visitors for two years. He explains the message about God's kingdom to local leaders and continues teaching without hindrance, while letters associated with his imprisonment circulate among the churches.",
+        "historicalContext": "Rome was the empire's political center and a vast, multiethnic city connected to the provinces by roads and sea routes. Paul's guarded residence allowed him to receive visitors and maintain contact with communities across the Mediterranean.",
+        "companions": [
+          {
+            "name": "Luke",
+            "role": "Longtime coworker and travel companion, traditionally identified as the author of Acts."
+          },
+          {
+            "name": "Timothy",
+            "role": "Trusted younger coworker and fellow teacher who served Paul's mission across several regions."
+          },
+          {
+            "name": "Tychicus",
+            "role": "Asian coworker and messenger associated with carrying Paul's letters to churches."
+          },
+          {
+            "name": "Epaphroditus",
+            "role": "Envoy from Philippi who brought support to Paul and later returned to the church."
+          },
+          {
+            "name": "Onesimus",
+            "role": "Colossian believer whose story is central to Paul's letter to Philemon."
+          },
+          {
+            "name": "John Mark",
+            "role": "Former missionary assistant and later coworker welcomed by Paul."
+          }
+        ],
+        "lettersWritten": [
+          "Ephesians",
+          "Philippians",
+          "Colossians",
+          "Philemon"
+        ]
+      }
+    ]
+  }
+]

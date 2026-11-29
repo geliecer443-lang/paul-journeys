@@ -12,14 +12,13 @@ import {
 import L from "leaflet"
 import "leaflet/dist/leaflet.css"
 
-import type { JourneyStop, MissionaryJourney } from "@/src/types/journey"
+import type { JourneyStop, MissionaryJourney } from "@/types/journey"
 
 interface JourneyMapProps {
   journey: MissionaryJourney
   selectedStop: JourneyStop | null
   selectedCompanion: string | null
   isReviewMode: boolean
-  isDarkMode?: boolean
   onSelectStop: (stop: JourneyStop) => void
 }
 
@@ -102,7 +101,6 @@ export default function JourneyMap({
   selectedStop,
   selectedCompanion,
   isReviewMode,
-  isDarkMode = true,
   onSelectStop,
 }: JourneyMapProps) {
   const routeCoordinates = journey.stops
@@ -120,12 +118,8 @@ export default function JourneyMap({
         style={{ height: "100%", width: "100%" }}
       >
         <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
-          url={
-            isDarkMode
-              ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-              : "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
-          }
+          attribution='Tiles &copy; Esri &mdash; Sources: Esri, HERE, Garmin, USGS, Intermap, INCREMENT P, NRCan, Esri Japan, METI, Esri China (Hong Kong), Esri Korea, Esri (Thailand), NGCC, <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, and the GIS User Community'
+          url="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}"
         />
 
         <FitBounds coordinates={routeCoordinates} />
@@ -147,7 +141,9 @@ export default function JourneyMap({
 
           let companionMatch: "none" | "match" | "dimmed" = "none"
           if (selectedCompanion) {
-            companionMatch = stop.companions.includes(selectedCompanion)
+            companionMatch = stop.companions.some(
+              (companion) => companion.name === selectedCompanion
+            )
               ? "match"
               : "dimmed"
           }
